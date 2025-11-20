@@ -1,0 +1,51 @@
+.computer{
+    height: 500px;
+}
+.head{
+    text-align: center;
+    margin-top: 200px;
+}
+.company{
+    text-align: center;
+}
+.mobile{
+    height: 50px;
+    width: 700px;
+    border-radius: 30px;
+    padding-left: 15px;
+    font-size: 20px;
+}
+.solar{
+    display: flex;
+    margin-left: 150px;
+    margin-right: 150px;
+    justify-content: center;
+}
+.screen{
+    height: 100px;
+    width: 150px;
+}
+.temperature{
+    font-size: 70px;
+    margin: 0px;
+    padding: 0px;
+}
+.mars{
+    font-size: 50px;
+    margin: 0px;
+    padding: 0px;
+}
+.earth{
+    font-size: 20px;
+    margin: 0px;
+    padding: 0px;
+    margin-left: 30px;
+}
+.orbit{
+    font-size: 25px;
+    margin: 0px;
+}
+.roof{
+    text-align: center;
+    margin-top: 100px;
+}

@@ -1,0 +1,51 @@
+{%  extends 'weather/base.html' %}
+{%  load static %}
+{%  block title %}Home{%  endblock %}
+{%  block content %}
+
+<div class = "computer">
+    <div class = "window">
+        <h1 class = "head">aninda Weather.</h1>
+    </div>
+    
+    <div>
+        <form method = "POST">
+            {%  csrf_token %}
+            <div class = "company">
+                <input type = "text" name = "city" class = "mobile">
+            </div>       
+        </form>
+    </div>
+
+    <div class = "solar">
+        <p class = "temperature">{{temp}}&#176; C</p>
+        <img src = "http://openweathermap.org/img/w/{{icon}}.png" class = "screen">
+        <p>{{description}}</p>
+    </div>
+
+    <div class = "solar">
+        <p>{{day}}</p>
+    </div>
+
+    <div class = "solar">
+        <p class = "orbit">{{temp_max}}&#176;C-</p>
+        <p class = "orbit">{{temp_min}}&#176;C</p>
+    </div>
+
+    <div class = "solar">
+        <p class = "mars">{{city}},</p>
+        <p class = "mars">{{country}}</p> 
+    </div>
+
+    <div class = "solar">
+        <p class = "earth">Wind speed:{{wind}}Km/h</p>
+        <p class = "earth">Humidity: {{humidity}}%</p>
+    </div>
+
+    <div class = "roof">
+        <p>&copy;All Rights are Reserved by ANINDA KUNDU {%  now 'Y' %}</p>
+    </div>
+</div>
+
+
+{% endblock  %}
